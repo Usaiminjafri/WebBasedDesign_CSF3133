@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const username = prompt("What is your name? ");
+        const year = prompt("What is your year of birth? ");
+        const age = 2026 - year;
+        const showage = confirm("Show your " + age);
+            if (showage){
+                alert("hye" +username + ",you are "+ age); 
+            } else{
+                alert("Ok,bye!");
+            }
+        const input = prompt("Enter mark :");
+        const mark = Number(input);
+
+        let grade;
+        if(input === null || input.trim === "" || Number.isNaN(mark)){
+            grade = "Invelid mark";
+        }else if (mark >= 80 && mark <= 100){
+            grade = "A";
+        }else if (mark >= 65 && mark <= 79){
+            grade = "B";
+        }else if (mark >= 50 && mark <= 64){
+            grade = "C";
+        }else if (mark >= 0 && mark <= 49){
+            grade = "F";
+        }else{
+            grade = "Invalid mark";
+        }
+        alert("grade :"+grade);
+
+    </script>
+    
+</body>
+</html>
